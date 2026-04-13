@@ -1,0 +1,384 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 20px;
+    color: #00000F;
+}
+
+/* navbar setting*/
+a {
+    text-decoration: none;
+}
+
+.nav-bar li {
+    list-style: none;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    box-shadow: 5px 7px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 19px 20px;
+    margin: 5px;
+    background: #ffffff;
+    border-bottom: 1px solid goldenrod;
+}
+
+.nav-bar ul li::after {
+    content: '';
+    height: 2px;
+    width: 0;
+    display: block;
+    background-color: rgb(13, 2, 44);
+    transition: 0.5s;
+}
+
+.nav-bar ul li:hover::after {
+    width: 100%;
+}
+
+.logo img {
+    height: 45px;
+    width: 45px;
+}
+
+.nav-bar {
+    text-align: right;
+}
+
+.nav-bar ul li a {
+    font: 1em sans-serif;
+    color: blue;
+}
+
+.nav-bar ul li {
+    display: inline-block;
+    padding: 6px 12px;
+    position: relative;
+}
+
+.logo {
+    margin-top: 14px;
+    gap: 10px;
+    font-size: 1.2em;
+    text-transform: uppercase;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    color: white;
+    text-shadow: 2px 2px 4px #00000F, 0 0 5px #0000FF, 0 0 5px #ff000d, -1px 0 black, -1px 0 black, -1px 0 black, -1px 0 black;
+}
+
+.button {
+    margin-top: 15px;
+    gap: 10px;
+    font-size: 1.2em;
+    text-transform: uppercase;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    color: rgb(52, 31, 170);
+    line-height: 1;
+    border: 5px solid #00000F;
+    cursor: pointer;
+    transition: 0.4s;
+    border-radius: 17px;
+    padding: 5px;
+    background-color: #ffffff;
+}
+
+.button:hover {
+    color: #ffffff;
+    background-color: #00000F;
+    font-family: monospace;
+    border: 3px dotted white;
+}
+
+/*home setting*/
+#home {
+    margin-top: 60px;
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-evenly;
+    text-align: justify;
+    min-height: 100vh;
+}
+
+#home img {
+    width: 120px;
+    border: 3px solid;
+    border-radius: 20%;
+}
+
+#home .introduce {
+    margin: 40px;
+}
+
+#home .introduce p {
+    color: #00000F;
+    line-height: 30px;
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*let me style about me so */
+
+#about {
+    margin-top: 100px;
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#about h3 {
+    text-align: center;
+    text-transform: uppercase;
+    padding: 30px;
+    font-size: 30px;
+    color: white;
+    -webkit-text-stroke: 1px #00000F;
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#about span,
+#about p {
+    color: blue;
+    text-transform: uppercase;
+    font-size: 20px;
+    padding: 0px 50px;
+    line-height: 35px;
+    text-justify: auto;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#about h4 {
+    color: rgb(25, 25, 139);
+    text-transform: uppercase;
+    font-size: 20px;
+    margin-top: 5px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#about h5 {
+    color: rgb(25, 25, 139);
+    text-transform: uppercase;
+    font-size: 18px;
+    margin-top: 15px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+/*footer*/
+.my-contact {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+footer {
+    border: 1px solid;
+    padding: 2%;
+}
+
+.handles {
+    display: flex;
+    flex-direction: column;
+}
+
+footer .my-contact p {
+    color: #00000F;
+    text-align: center;
+    padding: 12px;
+    text-transform: uppercase;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+footer p {
+    color: #00000F;
+    text-align: center;
+    padding: 12px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/*our sevices */
+#service {
+    min-height: 100vh;
+}
+
+.services-container {
+    margin: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#service .services {
+    min-width: 30vh;
+    display: flex;
+    background-color: #00000F;
+    align-items: center;
+    color: #ffffff;
+    justify-content: center;
+    margin-top: 100px;
+    padding: 40px;
+}
+
+#service .services p {
+    text-transform: capitalize;
+    font-family: cursive;
+    font-size: 25px;
+    color: #ffffff;
+    justify-content: center;
+}
+
+.row {
+    display: grid;
+    margin: 20px;
+    position: relative;
+    align-items: center;
+    margin-left: 30%;
+    justify-content: center;
+    max-width: 50%;
+    grid-template-columns: auto auto;
+}
+
+.col {
+    flex-basis: 31%;
+    border-radius: 10px;
+    margin: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding: 25px;
+    position: relative;
+    box-shadow: 0 8px 18px 0 rgba(0, 0, 0, 0.5);
+}
+
+.col p {
+    padding: 0%;
+    text-align: justify;
+}
+
+#service p {
+    text-transform: capitalize;
+    margin-top: 15px;
+}
+
+#service a {
+    text-transform: uppercase;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero button {
+    color: gold;
+    border-right: 1px solid gold;
+    border-left: 1px solid navy;
+    border-top: 2px solid blue;
+    border-bottom: 2px solid #00000F;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50px;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    font-weight: bolder;
+    font-style: oblique;
+    transition: 1s;
+}
+
+.hero button:hover {
+    color: white;
+    background-color: gold;
+    cursor: grab;
+}
+
+@media screen and (max-width: 480px) {
+    nav {
+        display: grid;
+        grid-template-columns: auto;
+        box-shadow: none;
+    }
+
+    .nav-bar ul li {
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 15px;
+    }
+
+    .nav-bar {
+        text-align: left;
+    }
+
+    .button {
+        text-align: center;
+        padding: 9px;
+        margin-left: 10px;
+    }
+
+    #home {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #home h1 {
+        font-size: 20px;
+    }
+
+    img {
+        opacity: 0%;
+    }
+
+
+    #about span,
+    p {
+        text-align: justify;
+        font-size: 18px;
+    }
+
+    .nav-bar ul li::after {
+        content: none;
+        height: 0%;
+        width: 0;
+    }
+
+    .nav-bar ul li:hover::after {
+        width: 0%;
+    }
+    nav {
+        top: 0%;
+        position: relative;
+    }
+    .row {
+        display: grid;
+        grid-template-columns: auto;
+    }
+    .hero {
+        display: grid;
+        grid-template-columns: auto;
+        justify-content: space-evenly;
+        gap: 20px;
+    }
+    .my-contact {
+        display: grid;
+        grid-template-columns: auto;
+        gap: 20px;
+    }
+    .col p, .col a {
+        font-size: 14px;
+        text-align: left;
+        line-height: 20px;
+    }
+}
